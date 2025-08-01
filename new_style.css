@@ -1,0 +1,360 @@
+body {
+  background-color: #f3f4f5;
+}
+/* width */
+::-webkit-scrollbar {
+  width: 10px;
+  border-radius: 10px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 10px;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+  border-radius: 10px;
+}
+
+.brand_container {
+  position: absolute;
+  top: -14px; /* push it a bit down */
+  left: -14px; /* push it a bit from the left */
+  z-index: 999;
+  width: auto;
+}
+
+.brand_container img {
+  position: relative; /* change to relative if you don’t need stacking */
+  width: 480px; /* reduce size; adjust as needed */
+  height: auto;
+}
+
+.brand_container .header_logo {
+  width: 12%;
+  margin: 20px 15px;
+}
+
+.header_logo_bg {
+  width: 45%;
+}
+
+#carouselExampleControls .carousel-item {
+  height: 98vh;
+}
+
+/* #carouselExampleControls .carousel-item img {
+  animation: zoom-in-zoom-out 50s ease infinite;
+} */
+
+.d-block-center-text {
+  position: absolute;
+  text-align: center;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.d-block-center-text h4,
+.d-block-center-text h2 {
+  color: white;
+}
+
+.feature_box_area_full .icon .material-symbols-outlined {
+  font-size: 40px;
+}
+
+.service-item {
+  background-color: #ffffff;
+  padding: 30px;
+  height: 100%;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  border: 1px solid #e0e0e0;
+}
+
+.service-item:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+  background-color: #f9fbfd;
+  border-color: transparent;
+}
+
+.service-icon {
+  width: 60px;
+  height: 60px;
+  background: none;
+  /* background: #e9f0f7; */
+  color: #007bff;
+  margin: 0 auto 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0;
+  /* border-radius: 50%; */
+  font-size: 28px;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.service-item:hover .service-icon {
+  background: #007bff;
+  color: #ffffff;
+}
+
+/* Uniform height and image styling */
+.portfolio-card {
+  height: 250px;
+  transition: transform 0.3s ease;
+}
+
+.portfolio-card img {
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Optional: slight zoom on hover */
+.portfolio-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.portfolio-item:hover .position-relative {
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.glass-blue-bg {
+  background-color: #eaeff3;
+}
+.row.mx-auto.px-0 .col-lg-6.col-md-6.col-sm-12.py-4:hover {
+  background-color: #dde3e7;
+  border-radius: 10px;
+}
+.row.mx-auto.px-0 .col-lg-6.col-md-6.col-sm-12.py-4 {
+  cursor: pointer;
+}
+.video-caesoul {
+  width: 50%;
+  margin: 0 auto;
+}
+.solution-dig img {
+  width: 100%;
+}
+/* On screens that are 992px or less, set the background color to blue */
+@media screen and (max-width: 992px) {
+  .video-caesoul {
+    width: 80%;
+  }
+  .navbar.navbar-expand-lg {
+    padding: 30px;
+  }
+  #carouselExampleControls .carousel-item {
+    height: 60vh;
+  }
+  .header_logo_bg {
+    width: 50%;
+  }
+  .solution-dig {
+    width: 70%;
+  }
+  .solution-dig .py-5.m-0 {
+    padding: 0px !important;
+  }
+  .col-1 {
+    display: none;
+  }
+  .d-block-center-text {
+    top: 70%;
+  }
+}
+@media screen and (max-width: 600px) {
+  #carouselExampleControls .carousel-item {
+    height: 50vh;
+  }
+  .brand_container img {
+    display: none !important;
+  }
+  #scroll-image {
+    opacity: 0.9 !important;
+  }
+  .header.header-style-3 {
+    position: relative !important;
+  }
+  .col-1 {
+    display: none;
+  }
+  #carouselExampleControls .carousel-item .fs-1 {
+    font-size: 20px !important;
+  }
+  #carouselExampleControls .carousel-item img {
+    animation: none;
+  }
+  .video-btn button {
+    height: 40px;
+    width: 40px;
+  }
+  .video-btn button .fa-solid,
+  .fas {
+    font-size: medium;
+  }
+  .d-block-center-text {
+    top: 50%;
+  }
+}
+@keyframes zoom-in-zoom-out {
+  0% {
+    transform: scale(1.5, 1.5);
+  }
+
+  50% {
+    transform: scale(1, 1);
+  }
+
+  100% {
+    transform: scale(1.5, 1.5);
+  }
+}
+#scroll-image {
+  width: 111px;
+  position: absolute;
+  top: -30px;
+  left: 40px;
+  opacity: 1;
+  transition: opacity 1s ease;
+}
+.header.header-style-3 {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 99;
+}
+
+* {
+  margin: 0px;
+  padding: 0px;
+  font-family: poppins;
+  box-sizing: border-box;
+}
+a {
+  text-decoration: none;
+}
+#testimonials {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  width: 100%;
+}
+.testimonial-heading {
+  letter-spacing: 1px;
+  margin: 30px 0px;
+  padding: 10px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.testimonial-heading span {
+  font-size: 1.3rem;
+  color: #252525;
+  margin-bottom: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+.testimonial-box-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  width: 100%;
+}
+.testimonial-box {
+  width: 500px;
+  box-shadow: 2px 2px 30px rgba(0, 0, 0, 0.1);
+  background-color: #ffffff;
+  padding: 20px;
+  margin: 15px;
+  cursor: pointer;
+}
+.profile-img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin-right: 10px;
+}
+.profile-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+.profile {
+  display: flex;
+  align-items: center;
+}
+.name-user {
+  display: flex;
+  flex-direction: column;
+}
+.name-user strong {
+  color: #3d3d3d;
+  font-size: 1.1rem;
+  letter-spacing: 0.5px;
+}
+.name-user span {
+  color: #979797;
+  font-size: 0.8rem;
+}
+.reviews {
+  color: #f9d71c;
+}
+.box-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.client-comment p {
+  font-size: 0.9rem;
+  color: #4b4b4b;
+}
+.testimonial-box:hover {
+  transform: translateY(-10px);
+  transition: all ease 0.3s;
+}
+@media (max-width: 1060px) {
+  .testimonial-box {
+    width: 45%;
+    padding: 10px;
+  }
+}
+@media (max-width: 790px) {
+  .testimonial-box {
+    width: 100%;
+  }
+  .testimonial-heading h1 {
+    font-size: 1.4rem;
+  }
+}
+@media (max-width: 340px) {
+  .box-top {
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+  }
+  .reviews {
+    margin-top: 10px;
+  }
+}
+::selection {
+  color: #ffffff;
+  background-color: #252525;
+}
